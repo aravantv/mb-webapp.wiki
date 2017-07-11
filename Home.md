@@ -1,5 +1,7 @@
 # Scénario d'enculé
 
+## Data model
+
 Soit la structure suivante : 
 ```
 A : { b : B }
@@ -24,6 +26,7 @@ id4 = { city = "456" }
 id5 = { city = "86153" }
 id5 = { city = "86150" }
 ```
+## Bindings
 
 Binding 1:
 ```
@@ -44,4 +47,13 @@ Binding 2:
     Nothing ->
       Nothing
  )
+```
+
+## View
+
+```
++-----------+
+| [ 123   ] |
+| [ 86150 ] |
++-----------+
 ```
