@@ -24,3 +24,24 @@ id4 = { city = "456" }
 id5 = { city = "86153" }
 id5 = { city = "86150" }
 ```
+
+Binding 1:
+```
+\c:C ->
+  if c.name != ""
+  then c.name
+  else c.d.city
+```
+
+Binding 2:
+```
+\a ->
+  a.b.mapFilter (\b ->
+    case intOfString(binding1(b.c).get())
+    Just n ->
+      Just stringOfInt (n+1)
+    
+    Nothing ->
+      Nothing
+ )
+```
