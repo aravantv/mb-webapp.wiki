@@ -57,3 +57,9 @@ Binding 2:
 | [ 86151 ] |
 +-----------+
 ```
+
+## Scenarios
+
+Issues [#11](../../issues/11)-[#18](../../issues/11) describe various scenarios of adding or changing various elements on server and client side.
+
+
