@@ -1,0 +1,26 @@
+# Scénario d'enculé
+
+Soit la structure suivante : 
+```
+A : { b : B }
+B : { c :> C }
+C : { name : String, d :> D }
+D : { city : String }
+```
+
+Avec l'exemple suivant :
+```
+a =
+{ b = [
+  { c = id1 },
+  { c = id2 },
+  { c = id3 }
+  ]
+}
+id1 = { name = "123", d = id4 }
+id2 = { name = "Vincent", d = id5 }
+id3 = { name = "", d = id6 }
+id4 = { city = "456" }
+id5 = { city = "86153" }
+id5 = { city = "86150" }
+```
